@@ -1,0 +1,31 @@
+---
+title: Publish a game built outside Builder
+sidebarTitle: Upload a Web build
+description: Package a browser game as a ZIP, test it in a private preview, and submit it for review.
+---
+
+Use [Submit a project](https://playtagon.com/submit) to give a browser game made in your own tools a Playtagon page. This workflow starts with a Web export.
+
+## Prepare the ZIP
+
+Package the contents of your Web export so `index.html` is at the root of the ZIP. Include the files the game loads and reference them with relative paths. Playtagon hosts self-contained browser builds with local assets. Builds that depend on external services or multiple threads are unsupported.
+
+If your uploader shows **Web export settings and limits**, use the settings for your engine and check the current ZIP, file, and expanded-size limits before uploading.
+
+| Engine | Export settings |
+| --- | --- |
+| HTML5 or Phaser | Package the production build with dependencies bundled locally. |
+| Unity | Export for Web with Data Caching and Decompression Fallback disabled. |
+| Godot | Export for Web with threads and progressive web app disabled. |
+
+## Test the uploaded build
+
+1. Sign in and open [Submit a project](https://playtagon.com/submit). Add a title, summary, category, and cover. Include useful controls or screenshots where relevant.
+2. In **Playable & tags → Game ZIP**, select **Upload ZIP**. If validation flags a problem, check the reported reason, re-export if needed, and replace the ZIP.
+3. When the build is **Validated and ready for review**, select **Preview build**. Test starting a round, its controls and sound, finishing, and restarting. Check layout and input on the devices you plan to support.
+
+## Submit and update the game
+
+Select **Save private draft** if you need more time. When you're ready, confirm that you have the rights to publish the game and artwork, then select **Submit for review**. Track the review in [Your projects](https://playtagon.com/account/submissions). If changes are requested, use the feedback to update the draft and resubmit.
+
+After publication, return to the published project in **Your projects** to replace its ZIP. Preview the replacement and send it for another review. Share the public game link after the build you want players to see has gone live.

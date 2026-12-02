@@ -39,11 +39,11 @@
   "navigation": {
     "groups": [
       { "group": "Getting started", "pages": ["index", "quickstart"] },
-      { "group": "Builder", "pages": ["builder/plan-build-preview", "builder/versions"] },
-      { "group": "Publish", "pages": ["publish/store-page", "publish/game-access"] },
+      { "group": "Builder", "pages": ["builder/plan-build-preview", "builder/prompts-and-playtesting", "builder/versions"] },
+      { "group": "Publish", "pages": ["publish/store-page", "publish/upload-a-web-build", "publish/game-access"] },
       { "group": "Grow your audience", "pages": ["grow-your-audience"] },
-      { "group": "Numbers", "pages": ["numbers"] },
-      { "group": "Plans & credits", "pages": ["plans-and-credits"] },
+      { "group": "Numbers", "pages": ["numbers", "first-week-in-numbers"] },
+      { "group": "Plans & credits", "pages": ["plans-and-credits", "builder-credits"] },
       { "group": "Help", "pages": ["troubleshooting"] }
     ]
   }
