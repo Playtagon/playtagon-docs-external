@@ -14,7 +14,6 @@
   },
   "navbar": {
     "links": [
-      { "label": "Engine & SDK", "href": "https://playtagon-docs-external.vercel.app" },
       { "label": "Support", "href": "https://playtagon.com/support" }
     ],
     "primary": {
@@ -29,13 +28,6 @@
       "og:image": "https://playtagon.com/brand/og-playtagon-pixel-p-v1.png"
     }
   },
-  "redirects": [
-    { "source": "/playtagon-app/:path*", "destination": "https://playtagon-docs-external.vercel.app/playtagon-app/:path*" },
-    { "source": "/10-playtagon-app/:path*", "destination": "https://playtagon-docs-external.vercel.app/10-playtagon-app/:path*" },
-    { "source": "/sdk/:path*", "destination": "https://playtagon-docs-external.vercel.app/sdk/:path*" },
-    { "source": "/60-sdk/:path*", "destination": "https://playtagon-docs-external.vercel.app/60-sdk/:path*" },
-    { "source": "/readme", "destination": "https://playtagon-docs-external.vercel.app/readme" }
-  ],
   "navigation": {
     "groups": [
       { "group": "Getting started", "pages": ["index", "quickstart"] },
