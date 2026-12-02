@@ -1,0 +1,24 @@
+---
+title: Understand Numbers
+description: Read player, session, acquisition, retention, and release metrics for your published game.
+---
+
+Open a live game in Builder and select **Manage → Numbers**. Choose the last **7**, **28**, or **90 days** to compare measured activity. **All time** includes lifetime totals where available. Detailed charts with a limited history may still show the last 90 days.
+
+| View | What you can see |
+| --- | --- |
+| **Summary** | Player totals, recent activity, and a daily player chart. |
+| **Players** | Recorded sources, returning players, next-day, day-7 and day-30 retention, and weekly cohorts. |
+| **Play** | Starts, sessions, estimated play time, session lengths, devices, and a UTC weekday and hour grid. |
+| **Health** | Whether play is available, the published build check, and measured play by release. |
+
+Detailed history begins when tracking is enabled. Numbers cannot reconstruct earlier session lengths, sources, or return visits. A dash indicates unavailable data. Country reporting, runtime errors, frame rate, time to first playable frame, levels, custom events, and game revenue are currently unavailable.
+
+## How Numbers counts play
+
+- A player is a signed-in member whose game stays open and visible for at least ten seconds. Guests, the game's owner, Playtagon staff, and private test activity are excluded. **Game opens** use a separate count and can include multiple opens.
+- A new measured session begins after at least one minute without a signal. Play time is estimated while the game is visible. Hidden tabs pause signals, and simultaneous tabs do not add duplicate play time.
+- Dates use UTC. Day-1, day-7, and day-30 retention count new players who returned on the corresponding day after their first recorded play. A player is eligible only after that follow-up day has ended.
+- Weekly cohorts require at least ten new players. The session-length median needs ten completed sessions. The hour grid appears after ten sessions.
+
+Numbers shows aggregate data. In **Summary**, you can draft a question about those numbers and review it in Builder chat before sending. To see how communities contribute recorded players, [share tagged links](/grow-your-audience#tag-links-by-source).

@@ -1,0 +1,36 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "Playtagon",
+  "colors": {
+    "primary": "#CE5B21",
+    "light": "#EF9A6B",
+    "dark": "#A64212"
+  },
+  "favicon": "/favicon.ico",
+  "logo": {
+    "light": "/images/playtagon-light.svg",
+    "dark": "/images/playtagon-dark.svg"
+  },
+  "navbar": {
+    "links": [
+      { "label": "Support", "href": "https://playtagon.com/support" }
+    ],
+    "primary": {
+      "type": "button",
+      "label": "Open Playtagon",
+      "href": "https://playtagon.com"
+    }
+  },
+  "navigation": {
+    "groups": [
+      { "group": "Getting started", "pages": ["index", "quickstart"] },
+      { "group": "Builder", "pages": ["builder/plan-build-preview", "builder/versions"] },
+      { "group": "Publish", "pages": ["publish/store-page", "publish/game-access"] },
+      { "group": "Grow your audience", "pages": ["grow-your-audience"] },
+      { "group": "Numbers", "pages": ["numbers"] },
+      { "group": "Plans & credits", "pages": ["plans-and-credits"] },
+      { "group": "Help", "pages": ["troubleshooting"] }
+    ]
+  }
+}
