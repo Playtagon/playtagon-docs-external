@@ -1,0 +1,30 @@
+---
+title: Write prompts and playtest changes
+description: Refine a game plan, test one change at a time, and give Builder a bug it can reproduce.
+---
+
+Use the delivery bike game from [Quickstart](/quickstart) to practice reviewing a plan and testing a change. The prompts below are examples you can adapt to your own project.
+
+## Give the plan a finish line
+
+Describe what the player controls, what happens repeatedly during a round, and how the round ends. Add the devices you want to support and one thing a first build must get right. For the delivery game, that's collecting parcels and dodging puddles in one 45-second round, with a score and a restart.
+
+When **View game plan** becomes available, read it as if you were about to test the result. If it adds too much for a first build, select **Ask for changes** and narrow the scope.
+
+> Keep the first build to one street and one 45-second round. Collecting a parcel adds one point. Hitting a puddle briefly slows the bike. Keep arrow keys and touch controls. Leave extra levels for later.
+
+## Change one thing and test it
+
+Play a complete round before sending a follow-up. If the first move feels rushed, try a focused request.
+
+> Show a three-second countdown before the bike starts moving. Start the 45-second timer after the countdown. Keep scoring and controls unchanged.
+
+When the next build is ready, check the countdown on a fresh run and after Restart. Try the first move with the keyboard and with touch. A short checklist gives you a way to decide whether the change is ready.
+
+## Describe a bug Builder can reproduce
+
+Include the device or input method, the steps, what you expected, and what actually happened. Use the build you just tested. For example, if the score carries over after restarting, send a report like this.
+
+> In the phone preview, collect three parcels, wait for the round to end, then tap Restart. The new round begins with three points. Reset the score to zero when a new round begins. Keep the previous score visible on the results screen until I tap Restart.
+
+Reproduce the same steps after the fix, then play another full round. Use [Versions](/builder/versions) to preview a specific playable build and see which build is public before you send an update for review.
