@@ -1,72 +1,50 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
-  "name": "Mintlify Starter Kit",
+  "name": "Playtagon",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
+    "primary": "#CE5B21",
+    "light": "#EF9A6B",
+    "dark": "#A64212"
   },
-  "favicon": "/favicon.svg",
-  "navigation": {
-    "pages": [
-      {
-        "group": "Getting Started",
-        "pages": [
-          "index",
-          "quickstart"
-        ]
-      }
-    ],
-    "global": {
-      "anchors": [
-        {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
-        },
-        {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
-          "icon": "newspaper"
-        }
-      ]
-    }
-  },
+  "favicon": "/favicon.ico",
   "logo": {
-    "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
+    "light": "/images/playtagon-light.svg",
+    "dark": "/images/playtagon-dark.svg"
   },
   "navbar": {
     "links": [
-      {
-        "label": "Support",
-        "href": "mailto:support@mintlify.com"
-      }
+      { "label": "Engine & SDK", "href": "https://playtagon-docs-external.vercel.app" },
+      { "label": "Support", "href": "https://playtagon.com/support" }
     ],
     "primary": {
       "type": "button",
-      "label": "Dashboard",
-      "href": "https://app.mintlify.com"
+      "label": "Open Playtagon",
+      "href": "https://playtagon.com"
     }
   },
-  "contextual": {
-    "options": [
-      "copy",
-      "view",
-      "chatgpt",
-      "claude",
-      "perplexity",
-      "mcp",
-      "cursor",
-      "vscode"
+  "seo": {
+    "metatags": {
+      "canonical": "https://docs.playtagon.com",
+      "og:image": "https://playtagon.com/brand/og-playtagon-pixel-p-v1.png"
+    }
+  },
+  "redirects": [
+    { "source": "/playtagon-app/:path*", "destination": "https://playtagon-docs-external.vercel.app/playtagon-app/:path*" },
+    { "source": "/10-playtagon-app/:path*", "destination": "https://playtagon-docs-external.vercel.app/10-playtagon-app/:path*" },
+    { "source": "/sdk/:path*", "destination": "https://playtagon-docs-external.vercel.app/sdk/:path*" },
+    { "source": "/60-sdk/:path*", "destination": "https://playtagon-docs-external.vercel.app/60-sdk/:path*" },
+    { "source": "/readme", "destination": "https://playtagon-docs-external.vercel.app/readme" }
+  ],
+  "navigation": {
+    "groups": [
+      { "group": "Getting started", "pages": ["index", "quickstart"] },
+      { "group": "Builder", "pages": ["builder/plan-build-preview", "builder/versions"] },
+      { "group": "Publish", "pages": ["publish/store-page", "publish/game-access"] },
+      { "group": "Grow your audience", "pages": ["grow-your-audience"] },
+      { "group": "Numbers", "pages": ["numbers"] },
+      { "group": "Plans & credits", "pages": ["plans-and-credits"] },
+      { "group": "Help", "pages": ["troubleshooting"] }
     ]
-  },
-  "footer": {
-    "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
-    }
   }
 }
