@@ -16,11 +16,14 @@ Detailed history begins when tracking is enabled. Numbers cannot reconstruct ear
 
 ## How Numbers counts play
 
-- A player is a signed-in member whose game stays open and visible for at least ten seconds. Guests, the game's owner, Playtagon staff, and private test activity are excluded. **Game opens** use a separate count and can include multiple opens.
+- A player is someone who starts the game. When guest collection is enabled, this includes signed-out players and uses a browser identifier to estimate unique guests. Clearing that identifier or using another device can count a guest again. Guest history begins when collection is enabled. The game's owner, contributors, Playtagon staff, detected bots, and private test activity are excluded.
+- **Played a minute or more** counts players with at least one recorded session of 60 seconds. **Game opens** is a separate lifetime count of signed-in opens and can include multiple opens by the same person.
 - A new measured session begins after at least one minute without a signal. Play time is estimated while the game is visible. Hidden tabs pause signals, and simultaneous tabs do not add duplicate play time.
 - Dates use UTC. Day-1, day-7, and day-30 retention count new players who returned on the corresponding day after their first recorded play. A player is eligible only after that follow-up day has ended.
-- Weekly cohorts require at least ten new players. The session-length median needs ten completed sessions. The hour grid appears after ten sessions.
+- Weekly cohorts require at least ten new players. Retention percentages need at least 30 eligible new players. Smaller samples show counts such as 3 of 11. The session-length median needs ten completed sessions. The hour grid appears after ten sessions.
 
 Numbers shows aggregate data. In **Summary**, you can draft a question about those numbers and review it in Builder chat before sending. To see how communities contribute recorded players, [share tagged links](/grow-your-audience#tag-links-by-source).
 
 Use [Your first week in Numbers](/first-week-in-numbers) to compare two campaign links and decide what to check next.
+
+With MCP workspace reading enabled, you can [read aggregate Numbers from a connected client](/playtagon-mcp/workflows#read-a-game-and-its-numbers).

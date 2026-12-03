@@ -42,6 +42,7 @@
       { "group": "Publish", "pages": ["publish/store-page", "publish/upload-a-web-build", "publish/game-access"] },
       { "group": "Grow your audience", "pages": ["grow-your-audience"] },
       { "group": "Numbers", "pages": ["numbers", "first-week-in-numbers"] },
+      { "group": "Playtagon MCP", "pages": ["playtagon-mcp/connect", "playtagon-mcp/workflows"] },
       { "group": "Plans & credits", "pages": ["plans-and-credits", "builder-credits"] },
       { "group": "Help", "pages": ["troubleshooting"] }
     ]
