@@ -1,0 +1,36 @@
+---
+title: Connect to Playtagon MCP
+description: Sign in from a supported AI client, choose Builder workspace permissions, and revoke access when you are done.
+---
+
+Playtagon MCP connects your AI client to your Playtagon account. The production server uses Streamable HTTP at `https://mcp.playtagon.com/mcp`. You need an active Pro account and a supported client. You authorize the connection in your browser without an API key or a separate MCP invitation.
+
+## Set up your client
+
+1. Open [Connect a tool](https://playtagon.com/mcp#connect-tools) and choose **Codex CLI**, **Claude Code**, or **Hermes Agent**. Copy the configuration or setup command shown for that client. It includes the registered OAuth settings for Playtagon.
+2. Run the sign-in command for your client and approve access in the browser with your Playtagon account.
+3. Run the connection check. Reopen Codex if you are using Codex CLI so it loads the server's tools.
+
+| Client | Sign in | Check the connection |
+| --- | --- | --- |
+| Codex CLI | `codex mcp login playtagon` | `codex mcp get playtagon` |
+| Claude Code | `claude mcp login playtagon` | `claude mcp get playtagon` |
+| Hermes Agent | `hermes mcp login playtagon` | `hermes mcp test playtagon` |
+
+If the browser sign-in stalls, check your setup against the Playtagon client guide. The OAuth callback uses local port `18997`. Finish or stop any other connection attempt using that port before retrying.
+
+## Choose Builder workspace access
+
+Browser authorization gives the client access to the ZIP import workflow. To work with Builder projects, you also need [Builder access](/plans-and-credits#ai-builder-access-and-charges). Sign in on the Web and open [Workspace access](https://playtagon.com/mcp#workspace-access) to choose a permission.
+
+| Permission | What the client can do in Builder |
+| --- | --- |
+| **Not allowed** | The client has no access to your Builder workspace. |
+| **Read only** | The client can read your own projects, plans, build checks, saved store-page text, and aggregate Numbers. |
+| **Read and edit drafts** | The client can also save store-page text as a private draft and prepare requests for you to review. |
+
+Connected clients can receive private project text if you grant reading access. Choose **Remove workspace access** to remove Builder permissions while keeping the connection for ZIP import. Downgrading or removing access invalidates outstanding prepared requests.
+
+To revoke every connection, choose **Disconnect MCP** under **Connected agents** on [Playtagon MCP](https://playtagon.com/mcp). Your builds stay in Playtagon. A client must authorize again to reconnect.
+
+Continue with [MCP workflows](/playtagon-mcp/workflows) to read a game, prepare a Builder request, or import a ZIP.

@@ -1,0 +1,37 @@
+---
+title: Work with Playtagon from an AI client
+sidebarTitle: MCP workflows
+description: Read your projects and Numbers, prepare Builder requests, or import a browser ZIP for publication review.
+---
+
+After you [connect a client](/playtagon-mcp/connect), ask it to check its Playtagon capabilities. The `get_playtagon_capabilities` tool reports the available workflows and your current workspace permission. A client can use ZIP import without Builder workspace access.
+
+## Read a game and its Numbers
+
+With workspace reading enabled, ask your client to list your Builder games, then inspect a game you own. It can read the plan, recent build checks, and which build is public. For a published game with [Numbers](/numbers) available, it can read a 7-, 28-, or 90-day UTC report and retrieve a public game link with an optional campaign label.
+
+> Find my delivery bike game. Tell me which build is public, summarize the last 28 days in Numbers, and give me a public link tagged `newsletter-launch`.
+
+Numbers returns aggregate metrics. A missing measure means the data is unavailable. Player identities and individual session histories stay out of the report.
+
+## Edit a store-page draft
+
+With workspace editing enabled, first save a draft in [Builder → Store page](/publish/store-page). Ask the client to read the current draft and propose or save changes to text such as the title, summary, description, or controls. If you edit the draft in Builder at the same time, ask the client to reread the current revision before it tries again. Review the result in **Store page**.
+
+## Prepare work for Builder
+
+The client can prepare a new game idea, a message to an existing project, a build request for the current plan, or a publication request. For example, ask it to prepare a message to fix Restart in the delivery bike game and return the review link.
+
+1. Open the private review link in a browser signed in to the same Playtagon account. It is available to the owner for one hour.
+2. Check the request and select **Continue in Builder**. This opens Builder with the draft text, plan, or store page ready for your review.
+3. Take the next action in Builder. Send the message, confirm the current build quote, or follow the [publication checks and review](/publish/store-page) as applicable.
+
+Reading, saving draft text, creating tagged links, and preparing requests use no Playtagon AI credits. Builder shows any charges for builds and edits before you confirm. Your connected client's costs are separate. [How Builder credits work](/builder-credits).
+
+## Import a browser build
+
+1. [Prepare a Web ZIP](/publish/upload-a-web-build#prepare-the-zip). Ask your client to check the current build requirements, upload the ZIP, and report the validation result.
+2. Once the build passes validation, open its private preview and test the controls, sound, and restart. Complete a private project draft with the build and store-page details.
+3. Confirm your rights and submit the project for review. Follow its status in [Your projects](https://playtagon.com/account/submissions). The public playable becomes available after review and publication.
+
+ZIP validation uses no Playtagon AI credits. An uploaded ZIP or a saved draft stays private until the project is published.
