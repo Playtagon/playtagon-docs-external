@@ -35,15 +35,18 @@
       "og:image": "https://playtagon.com/brand/og-playtagon-pixel-p-v1.png"
     }
   },
+  "redirects": [
+    { "source": "/publish/upload-a-web-build", "destination": "/publish/store-page", "permanent": true },
+    { "source": "/publish/upload-a-web-build.md", "destination": "/publish/store-page.md", "permanent": true }
+  ],
   "navigation": {
     "groups": [
-      { "group": "Getting started", "pages": ["index", "quickstart"] },
-      { "group": "Builder", "pages": ["builder/plan-build-preview", "builder/prompts-and-playtesting", "builder/versions"] },
-      { "group": "Publish", "pages": ["publish/store-page", "publish/upload-a-web-build", "publish/game-access"] },
-      { "group": "Grow your audience", "pages": ["grow-your-audience"] },
+      { "group": "Start", "pages": ["index", "quickstart"] },
+      { "group": "Build & test", "pages": ["builder/plan-build-preview", "builder/prompts-and-playtesting", "builder/versions"] },
+      { "group": "Publish & share", "pages": ["publish/store-page", "publish/game-access", "grow-your-audience"] },
       { "group": "Numbers", "pages": ["numbers", "first-week-in-numbers"] },
-      { "group": "Playtagon MCP", "pages": ["playtagon-mcp/connect", "playtagon-mcp/workflows"] },
       { "group": "Plans & credits", "pages": ["plans-and-credits", "builder-credits"] },
+      { "group": "Connected tools", "pages": ["playtagon-mcp/connect", "playtagon-mcp/workflows"] },
       { "group": "Help", "pages": ["troubleshooting"] }
     ]
   }
